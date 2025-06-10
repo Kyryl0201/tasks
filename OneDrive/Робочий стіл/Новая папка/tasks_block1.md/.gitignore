@@ -1,0 +1,12 @@
+# Игнорировать системные файлы Windows
+AppData/
+NTUSER.DAT
+$Recycle.Bin/
+# Игнорировать временные файлы
+*.log
+*.tmp
+# Игнорировать пользовательские данные
+Desktop/
+Documents/
+Downloads/
+Favorites/
